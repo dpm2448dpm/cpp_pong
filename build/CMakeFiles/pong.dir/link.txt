@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/pong.dir/link.d CMakeFiles/pong.dir/src/main.cpp.o CMakeFiles/pong.dir/src/game.cpp.o -o pong   -L/usr/local/lib  -Wl,-rpath,/usr/local/lib -lraylib -lm -lpthread -ldl -lrt -lX11

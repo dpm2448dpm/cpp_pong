@@ -1,0 +1,3 @@
+/home/dperezm24/Desktop/projects/cpp_pong/build/CMakeFiles/pong.dir
+/home/dperezm24/Desktop/projects/cpp_pong/build/CMakeFiles/edit_cache.dir
+/home/dperezm24/Desktop/projects/cpp_pong/build/CMakeFiles/rebuild_cache.dir
